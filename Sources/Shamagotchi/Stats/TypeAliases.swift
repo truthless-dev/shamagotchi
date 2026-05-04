@@ -1,0 +1,1 @@
+public typealias StatValue = Double
